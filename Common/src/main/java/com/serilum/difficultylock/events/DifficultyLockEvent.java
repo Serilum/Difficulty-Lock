@@ -13,7 +13,10 @@ public class DifficultyLockEvent {
 	public static void onClientTick(Minecraft mc) {
 		if (mc.screen instanceof CreateWorldScreen) {
 			Util.processScreenTick((CreateWorldScreen)mc.screen);
+			return;
 		}
+
+		Util.forgetWorldCreationButtons();
 	}
 
 	public static void onWorldLoad(ServerLevel serverLevel) {
