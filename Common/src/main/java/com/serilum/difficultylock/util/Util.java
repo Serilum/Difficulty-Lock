@@ -18,6 +18,12 @@ public class Util {
 		actuallySetDifficulty(createWorldScreen);
 	}
 
+	public static void forgetWorldCreationButtons() {
+		gameModeButton = null;
+		difficultyButton = null;
+		allowCheatsButton = null;
+	}
+
 	public static Difficulty getDifficultyFromConfig() {
 		if (ConfigHandler.forceHardcoreMode) {
 			return Difficulty.HARD;

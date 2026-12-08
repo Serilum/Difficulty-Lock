@@ -11,9 +11,12 @@ import net.minecraft.world.level.storage.WorldData;
 
 public class DifficultyLockEvent {
 	public static void onClientTick(Minecraft mc) {
-		if (mc.gui.screen()instanceof CreateWorldScreen) {
+		if (mc.gui.screen() instanceof CreateWorldScreen) {
 			Util.processScreenTick((CreateWorldScreen)mc.gui.screen());
+			return;
 		}
+
+		Util.forgetWorldCreationButtons();
 	}
 
 	public static void onWorldLoad(ServerLevel serverLevel) {
