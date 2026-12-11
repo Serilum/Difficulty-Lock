@@ -1,7 +1,7 @@
 package com.serilum.difficultylock;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.difficultylock.forge.config.IntegrateForgeConfig;
 import com.serilum.difficultylock.forge.events.ForgeDifficultyLockClientEvent;
 import com.serilum.difficultylock.forge.events.ForgeDifficultyLockEvent;

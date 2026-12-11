@@ -4,5 +4,5 @@ public class Reference {
 	public static final String MOD_ID = "difficultylock";
 	public static final String NAME = "Difficulty Lock";
 	public static final String VERSION = "5.3";
-	public static final String ACCEPTED_VERSIONS = "[26.3.0]";
+	public static final String ACCEPTED_VERSIONS = "[26.4.0]";
 }

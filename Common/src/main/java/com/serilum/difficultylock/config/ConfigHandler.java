@@ -1,7 +1,7 @@
 package com.serilum.difficultylock.config;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.difficultylock.util.Reference;
 
 import java.util.Arrays;

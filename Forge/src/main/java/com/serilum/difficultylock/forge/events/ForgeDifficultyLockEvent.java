@@ -1,6 +1,6 @@
 package com.serilum.difficultylock.forge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.difficultylock.events.DifficultyLockEvent;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
